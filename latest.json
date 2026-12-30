@@ -1,0 +1,15 @@
+{
+ "code": 5,
+ "name": "1.3.1",
+ "notes": "A small update to try one-tap updating. The faces are the same.",
+ "phone": {
+  "file": "Dialbox-1.3.1-phone.apk",
+  "sha256": "4fa2abd7b87d17d805575f41a6cd65d140ddbe17dd48d3610b8bc491ab02597f",
+  "size": 38755859
+ },
+ "watch": {
+  "file": "Dialbox-1.3.1-watch.apk",
+  "sha256": "efa214d6e70fad0212509fe11759c1991270d62224c56667e5f553778c5b0150",
+  "size": 30933703
+ }
+}
