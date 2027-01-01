@@ -1,15 +1,15 @@
 {
- "code": 6,
- "name": "1.4",
- "notes": "Auto-switch sets, battery saver, about 18 palettes for every face, backup and restore. Fixes cut-off time on Daisy, Stride and Outpost.",
+ "code": 7,
+ "name": "1.5",
+ "notes": "Fixes “the watch refused it”. New: clock fonts and thickness, hand designs and colours, customising on the watch, and the full complication list.",
  "phone": {
-  "file": "Dialbox-1.4-phone.apk",
-  "sha256": "3319447aa2e4b40f0275557f564cad2411dba9ec5e506cb6602c17be9799f98b",
-  "size": 38781983
+  "file": "Dialbox-1.5-phone.apk",
+  "sha256": "8e9d55da550948c34cf709354341e44610bf84ece0bc27d2d98710ae3779cf73",
+  "size": 37018876
  },
  "watch": {
-  "file": "Dialbox-1.4-watch.apk",
-  "sha256": "270c7aa329660af1149640fbbbddb437a72494f1d277ecd9ab28020f885540e0",
-  "size": 30943031
+  "file": "Dialbox-1.5-watch.apk",
+  "sha256": "0f6bd8571c33cf5529d78a2274967468ce51f52926bbd1a4cb662d6c7b578a9f",
+  "size": 36250727
  }
 }
