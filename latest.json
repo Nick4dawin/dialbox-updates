@@ -1,15 +1,15 @@
 {
- "code": 7,
- "name": "1.5",
- "notes": "Fixes “the watch refused it”. New: clock fonts and thickness, hand designs and colours, customising on the watch, and the full complication list.",
+ "code": 8,
+ "name": "1.6",
+ "notes": "Updates now run in the background on both devices and carry on where they stopped. You can lock the watch and close the app. Downloads are smaller too.",
  "phone": {
-  "file": "Dialbox-1.5-phone.apk",
-  "sha256": "8e9d55da550948c34cf709354341e44610bf84ece0bc27d2d98710ae3779cf73",
-  "size": 37018876
+  "file": "Dialbox-1.6-phone.apk",
+  "sha256": "62932685bbfafa4e8d447d0ff0117149983db6a6562e0538ca07b60fcd56d682",
+  "size": 22125892
  },
  "watch": {
-  "file": "Dialbox-1.5-watch.apk",
-  "sha256": "0f6bd8571c33cf5529d78a2274967468ce51f52926bbd1a4cb662d6c7b578a9f",
-  "size": 36250727
+  "file": "Dialbox-1.6-watch.apk",
+  "sha256": "13e4e5ae0883a4f0a4b12de64565c88c36b598fdd541eb6c0207aaec3b27f064",
+  "size": 28239655
  }
 }
